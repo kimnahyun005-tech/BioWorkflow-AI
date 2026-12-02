@@ -1,0 +1,362 @@
+﻿id,text,request_type,intent_labels,scenario_group,review_status,notes
+Q001,암 조직과 정상 조직의 유전자 발현 차이를 알고 싶어,SPECIFIC_TASK,DEG,G001,draft,
+Q002,발현 패턴이 비슷한 유전자들을 그룹으로 묶고 싶어,SPECIFIC_TASK,COEXPRESSION,G002,draft,
+Q004,Nomilin이 어떤 단백질을 표적으로 하는지 알고 싶어,SPECIFIC_TASK,COMPOUND_TARGET,G004,draft,
+Q006,이 유전자들이 어떤 신호 전달 경로와 관련 있는지 알고 싶어,SPECIFIC_TASK,ENRICHMENT,G006,draft,
+Q008,시간에 따른 단백질과 약물 복합체의 움직임을 분석하고 싶어,SPECIFIC_TASK,MD,G008,draft,
+Q009,PDB 파일에 있는 단백질을 3차원으로 보고 싶어,SPECIFIC_TASK,STRUCTURE_VIS,G009,draft,
+Q010,약물의 결합 위치와 시간에 따른 구조 안정성을 분석하고 싶어,SPECIFIC_TASK,DOCKING|MD,G010,draft,
+Q011,단백질 상호작용 네트워크와 관련 신호 경로를 분석하고 싶어,SPECIFIC_TASK,PPI|ENRICHMENT,G011,draft,
+Q013,도킹은 이미 끝났고 MD 시뮬레이션만 하고 싶어,SPECIFIC_TASK,MD,G013,draft,
+Q014,분자 도킹은 하지 말고 단백질 구조만 시각화하고 싶어,SPECIFIC_TASK,STRUCTURE_VIS,G014,draft,
+Q017,TNBC에 효과가 있을 만한 후보 약물을 처음부터 탐색하고 싶어,BROAD_GOAL,,G017,draft,
+Q018,단백질 분석하려는데 뭐부터 해야 해?,NEEDS_CLARIFICATION,,G018,draft,
+Q019,현미경 이미지에서 암세포를 자동으로 검출하고 싶어,OUT_OF_SCOPE,,G019,draft,
+Q020,항암제 처리 전후 발현이 달라진 유전자를 찾고 싶어,SPECIFIC_TASK,DEG,NEW_001,draft,
+Q021,RNA-seq 데이터로 두 집단의 발현량 차이를 분석해줘,SPECIFIC_TASK,DEG,NEW_002,draft,
+Q022,대조군에 비해 실험군에서 증가한 유전자가 궁금해,SPECIFIC_TASK,DEG,NEW_003,draft,
+Q023,정상 세포와 암세포에서 차등발현 유전자를 검출하고 싶어,SPECIFIC_TASK,DEG,G001,draft,
+Q025,유전자들의 발현 상관관계로 모듈을 나누고 싶어,SPECIFIC_TASK,COEXPRESSION,NEW_006,draft,
+Q026,WGCNA로 유전자 군집을 분석하고 싶어,SPECIFIC_TASK,COEXPRESSION,NEW_007,draft,
+Q027,발현 변화 양상이 비슷한 유전자 집합을 찾고 싶어,SPECIFIC_TASK,COEXPRESSION,NEW_008,draft,
+Q028,폐암과 연관된 유전자를 조사하고 싶어,SPECIFIC_TASK,DISEASE_GENE,NEW_009,draft,
+Q029,특정 질병에 관련된 후보 유전자 목록이 필요해,SPECIFIC_TASK,DISEASE_GENE,NEW_010,draft,
+Q030,당뇨병 관련 유전자는 어디서 찾을 수 있을까,SPECIFIC_TASK,DISEASE_GENE,NEW_011,draft,
+Q031,유방암과 관련 있다고 보고된 유전자를 찾아줘,SPECIFIC_TASK,DISEASE_GENE,NEW_012,draft,
+Q032,이 천연물의 표적 단백질 후보를 알고 싶어,SPECIFIC_TASK,COMPOUND_TARGET,NEW_013,draft,
+Q033,화합물에 대한 기존 활성 실험 데이터를 찾고 싶어,SPECIFIC_TASK,COMPOUND_TARGET,NEW_014,draft,
+Q034,특정 물질이 작용할 가능성이 있는 표적을 예측하고 싶어,SPECIFIC_TASK,COMPOUND_TARGET,NEW_015,draft,
+Q035,신약 후보 물질과 관련된 단백질 목록을 조사해줘,SPECIFIC_TASK,COMPOUND_TARGET,NEW_016,draft,
+Q038,서로 기능적으로 연관된 단백질들의 네트워크를 보고 싶어,SPECIFIC_TASK,PPI,NEW_019,draft,
+Q040,선정한 유전자들이 어떤 KEGG 경로에 풍부한지 궁금해,SPECIFIC_TASK,ENRICHMENT,NEW_021,draft,
+Q041,이 유전자 집합이 참여하는 생물학적 과정을 찾고 싶어,SPECIFIC_TASK,ENRICHMENT,NEW_022,draft,
+Q042,세포 사멸 관련 경로가 유의하게 풍부한지 분석해줘,SPECIFIC_TASK,ENRICHMENT,NEW_023,draft,
+Q043,리간드의 가능한 결합 포즈를 계산하고 싶어,SPECIFIC_TASK,DOCKING,NEW_024,draft,
+Q045,단백질 결합 포켓에 리간드가 어떻게 배치되는지 예측해줘,SPECIFIC_TASK,DOCKING,NEW_026,draft,
+Q046,시뮬레이션 궤적으로 RMSD와 RMSF를 계산하고 싶어,SPECIFIC_TASK,MD,NEW_027,draft,
+Q047,단백질 구조가 시간에 따라 어떻게 움직이는지 알고 싶어,SPECIFIC_TASK,MD,NEW_028,draft,
+Q048,분자동역학으로 복합체의 구조 변화를 살펴보고 싶어,SPECIFIC_TASK,MD,NEW_029,draft,
+Q049,단백질의 PDB 구조를 회전하면서 관찰하고 싶어,SPECIFIC_TASK,STRUCTURE_VIS,NEW_030,draft,
+Q051,이미 확보한 단백질 구조 파일을 그림으로 보고 싶어,SPECIFIC_TASK,STRUCTURE_VIS,NEW_032,draft,
+Q053,암 관련 유전자 후보를 수집하고 상호작용 네트워크도 분석해줘,SPECIFIC_TASK,DISEASE_GENE|PPI,NEW_034,draft,
+Q054,화합물의 표적 후보를 찾고 결합 위치도 예측하고 싶어,SPECIFIC_TASK,COMPOUND_TARGET|DOCKING,NEW_035,draft,
+Q055,공동발현 모듈을 찾은 뒤 관련 기능 경로를 분석하고 싶어,SPECIFIC_TASK,COEXPRESSION|ENRICHMENT,NEW_036,draft,
+Q057,차등발현 유전자를 검출하고 단백질 네트워크를 만들고 싶어,SPECIFIC_TASK,DEG|PPI,NEW_038,draft,
+Q058,약물의 결합 자세를 계산하고 3D로 보고 싶어,SPECIFIC_TASK,DOCKING|STRUCTURE_VIS,NEW_039,draft,
+Q059,MD를 수행하고 최종 구조를 시각화해줘,SPECIFIC_TASK,MD|STRUCTURE_VIS,NEW_040,draft,
+Q060,"약물의 표적 단백질을 찾고, 그 단백질들의 상호작용 네트워크를 분석하고 싶어",SPECIFIC_TASK,COMPOUND_TARGET|PPI,NEW_041,draft,
+Q061,약물의 도킹 점수를 계산하고 복합체가 시간에 따라 어떻게 움직이는지 확인하고 싶어,SPECIFIC_TASK,DOCKING|MD,G010,draft,
+Q063,단백질 간 연결 관계와 관련 신호전달 경로를 함께 분석해줘,SPECIFIC_TASK,PPI|ENRICHMENT,G011,draft,
+Q064,내 단백질을 분석하려고 하는데 어떻게 해야 해?,NEEDS_CLARIFICATION,,G018,draft,
+Q066,유전자 관련해서 뭔가 분석하고 싶어,NEEDS_CLARIFICATION,,NEW_047,draft,
+Q067,결합을 확인하고 싶은데 어떤 결합을 봐야 할지 모르겠어,NEEDS_CLARIFICATION,,NEW_048,draft,
+Q068,현미경 사진에서 세포를 자동 분할하고 싶어,OUT_OF_SCOPE,,NEW_049,draft,
+Q069,환자의 CT 영상을 이용해 암을 진단하고 싶어,OUT_OF_SCOPE,,NEW_050,draft,
+Q071,단일세포 RNA-seq 데이터에서 세포 유형을 군집화하고 싶어,OUT_OF_SCOPE,,NEW_052,draft,
+Q072,새로운 항암제 후보를 발굴하려면 어떤 분석부터 해야 할까?,BROAD_GOAL,,NEW_053,draft,
+Q073,천연물의 항암 가능성을 계산적으로 검토하고 싶어,BROAD_GOAL,,NEW_054,draft,
+Q075,어떤 약물이 암 치료 후보로 적합할지 연구하고 싶어,BROAD_GOAL,,NEW_056,draft,
+Q076,단백질 표적 발굴부터 검증까지 연구 계획을 세우고 싶어,BROAD_GOAL,,NEW_057,draft,
+Q077,네트워크 약리학 연구를 처음부터 진행하고 싶어,BROAD_GOAL,,NEW_058,draft,
+Q079,천연 화합물의 가능한 작용 기전을 연구하려고 해,BROAD_GOAL,,NEW_060,draft,
+Q080,질병 관련 후보 표적을 선별하고 후속 분석을 계획하고 싶어,BROAD_GOAL,,NEW_061,draft,
+Q081,암 조직과 정상 조직의 발현량 차이 비교를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DEG,S_DEG_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q082,암 조직과 정상 조직의 발현량 차이 비교 방법을 알려줄 수 있어?,SPECIFIC_TASK,DEG,S_DEG_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q083,연구에서 암 조직과 정상 조직의 발현량 차이 비교를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DEG,S_DEG_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q084,암 조직과 정상 조직의 발현량 차이 비교에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DEG,S_DEG_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q085,암 조직과 정상 조직의 발현량 차이 비교를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DEG,S_DEG_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q086,항암제 처리 전후 차등발현 유전자 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DEG,S_DEG_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q087,항암제 처리 전후 차등발현 유전자 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,DEG,S_DEG_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q088,연구에서 항암제 처리 전후 차등발현 유전자 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DEG,S_DEG_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q089,항암제 처리 전후 차등발현 유전자 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DEG,S_DEG_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q090,항암제 처리 전후 차등발현 유전자 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DEG,S_DEG_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q096,여러 시점에서 발현량이 달라지는 유전자를 검출하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DEG,S_DEG_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q097,시간에 따라 차등발현되는 유전자를 찾는 방법을 알려줄 수 있어?,SPECIFIC_TASK,DEG,S_DEG_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q098,여러 시점의 RNA-seq 데이터에서 유의하게 발현이 변하는 유전자를 찾으려는데 뭘 쓰면 될까?,SPECIFIC_TASK,DEG,S_DEG_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q099,시간대별 유전자 발현 차이를 검정하는 데 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DEG,S_DEG_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q100,처리 시간에 따른 차등발현 유전자 분석을 진행하려면 무엇부터 해야 해?,SPECIFIC_TASK,DEG,S_DEG_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q101,상향 및 하향 발현 유전자 검출을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DEG,S_DEG_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q102,상향 및 하향 발현 유전자 검출 방법을 알려줄 수 있어?,SPECIFIC_TASK,DEG,S_DEG_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q103,연구에서 상향 및 하향 발현 유전자 검출을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DEG,S_DEG_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q104,상향 및 하향 발현 유전자 검출에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DEG,S_DEG_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q105,상향 및 하향 발현 유전자 검출을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DEG,S_DEG_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q106,발현 패턴이 비슷한 유전자 군집 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q107,발현 패턴이 비슷한 유전자 군집 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q108,연구에서 발현 패턴이 비슷한 유전자 군집 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q109,발현 패턴이 비슷한 유전자 군집 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q110,발현 패턴이 비슷한 유전자 군집 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q111,유전자 공동발현 네트워크 구축을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q112,유전자 공동발현 네트워크 구축 방법을 알려줄 수 있어?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q113,연구에서 유전자 공동발현 네트워크 구축을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q114,유전자 공동발현 네트워크 구축에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q115,유전자 공동발현 네트워크 구축을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q121,특정 표현형과 관련된 공동발현 모듈 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q122,특정 표현형과 관련된 공동발현 모듈 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q123,연구에서 특정 표현형과 관련된 공동발현 모듈 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q124,특정 표현형과 관련된 공동발현 모듈 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q125,특정 표현형과 관련된 공동발현 모듈 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q126,공동발현 모듈에서 핵심 유전자 조사를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q127,공동발현 모듈에서 핵심 유전자 조사 방법을 알려줄 수 있어?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q128,연구에서 공동발현 모듈에서 핵심 유전자 조사를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q129,공동발현 모듈에서 핵심 유전자 조사에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q130,공동발현 모듈에서 핵심 유전자 조사를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,COEXPRESSION,S_COEXPRESSION_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q131,TNBC 관련 유전자 조사를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q132,TNBC 관련 유전자 조사 방법을 알려줄 수 있어?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q133,연구에서 TNBC 관련 유전자 조사를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q134,TNBC 관련 유전자 조사에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q135,TNBC 관련 유전자 조사를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q141,당뇨병 관련 유전적 연관성 조사를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q142,당뇨병 관련 유전적 연관성 조사 방법을 알려줄 수 있어?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q143,연구에서 당뇨병 관련 유전적 연관성 조사를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q144,당뇨병 관련 유전적 연관성 조사에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q145,당뇨병 관련 유전적 연관성 조사를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q146,특정 질병과 연관된 유전자 후보를 조사하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q147,질병과 연관성이 보고된 유전자 목록을 찾는 방법을 알려줄 수 있어?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q148,질병명으로 관련 유전자 후보를 검색하려는데 뭘 쓰면 될까?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q149,질환과 연관된 유전자와 근거 정보를 조사할 도구를 추천해줘.,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q150,특정 질병에 연결된 유전자 후보를 찾아보려면 어디서 시작해야 해?,SPECIFIC_TASK,DISEASE_GENE,S_DISEASE_GENE_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q156,천연 화합물의 표적 단백질 후보 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q157,천연 화합물의 표적 단백질 후보 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q158,연구에서 천연 화합물의 표적 단백질 후보 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q159,천연 화합물의 표적 단백질 후보 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q160,천연 화합물의 표적 단백질 후보 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q171,신규 후보 물질의 예상 표적 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q172,신규 후보 물질의 예상 표적 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q173,연구에서 신규 후보 물질의 예상 표적 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q174,신규 후보 물질의 예상 표적 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q175,신규 후보 물질의 예상 표적 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q176,특정 단백질에 대한 화합물 활성 기록 조사를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q177,특정 단백질에 대한 화합물 활성 기록 조사 방법을 알려줄 수 있어?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q178,연구에서 특정 단백질에 대한 화합물 활성 기록 조사를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q179,특정 단백질에 대한 화합물 활성 기록 조사에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q180,특정 단백질에 대한 화합물 활성 기록 조사를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,COMPOUND_TARGET,S_COMPOUND_TARGET_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q181,단백질 상호작용 네트워크 구축을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,PPI,S_PPI_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q182,단백질 상호작용 네트워크 구축 방법을 알려줄 수 있어?,SPECIFIC_TASK,PPI,S_PPI_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q183,연구에서 단백질 상호작용 네트워크 구축을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,PPI,S_PPI_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q184,단백질 상호작용 네트워크 구축에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,PPI,S_PPI_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q185,단백질 상호작용 네트워크 구축을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,PPI,S_PPI_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q186,단백질 연결망의 허브 노드 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,PPI,S_PPI_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q187,단백질 연결망의 허브 노드 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,PPI,S_PPI_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q188,연구에서 단백질 연결망의 허브 노드 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,PPI,S_PPI_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q189,단백질 연결망의 허브 노드 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,PPI,S_PPI_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q190,단백질 연결망의 허브 노드 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,PPI,S_PPI_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q191,단백질 간 기능적 연관성 조사를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,PPI,S_PPI_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q192,단백질 간 기능적 연관성 조사 방법을 알려줄 수 있어?,SPECIFIC_TASK,PPI,S_PPI_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q193,연구에서 단백질 간 기능적 연관성 조사를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,PPI,S_PPI_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q194,단백질 간 기능적 연관성 조사에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,PPI,S_PPI_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q195,단백질 간 기능적 연관성 조사를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,PPI,S_PPI_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q196,PPI 네트워크 중심성 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,PPI,S_PPI_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q197,PPI 네트워크 중심성 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,PPI,S_PPI_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q198,연구에서 PPI 네트워크 중심성 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,PPI,S_PPI_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q199,PPI 네트워크 중심성 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,PPI,S_PPI_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q200,PPI 네트워크 중심성 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,PPI,S_PPI_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q206,유전자 목록의 GO 풍부도 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q207,유전자 목록의 GO 풍부도 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q208,연구에서 유전자 목록의 GO 풍부도 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q209,유전자 목록의 GO 풍부도 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q210,유전자 목록의 GO 풍부도 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q211,유전자 집합의 KEGG 경로 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q212,유전자 집합의 KEGG 경로 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q213,연구에서 유전자 집합의 KEGG 경로 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q214,유전자 집합의 KEGG 경로 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q215,유전자 집합의 KEGG 경로 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q216,세포사멸 관련 경로의 풍부도 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q217,세포사멸 관련 경로의 풍부도 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q218,연구에서 세포사멸 관련 경로의 풍부도 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q219,세포사멸 관련 경로의 풍부도 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q220,세포사멸 관련 경로의 풍부도 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q221,후보 유전자 집합에서 과대표현된 생물학적 기능을 분석하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q222,유전자 집합의 GO 기능 풍부도를 분석하는 방법을 알려줄 수 있어?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q223,선정한 유전자 목록에서 유의하게 풍부한 생물학적 과정을 찾으려면 뭘 쓰면 될까?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q224,유전자 집합에서 과대표현된 GO 기능을 찾을 분석 도구를 추천해줘.,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q225,후보 유전자의 기능 풍부도 분석을 진행하려면 어떤 순서로 해야 해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q226,신호전달 경로의 과대표현 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q227,신호전달 경로의 과대표현 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q228,연구에서 신호전달 경로의 과대표현 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q229,신호전달 경로의 과대표현 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q230,신호전달 경로의 과대표현 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,ENRICHMENT,S_ENRICHMENT_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q231,화합물의 단백질 결합 자세 예측을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DOCKING,S_DOCKING_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q232,화합물의 단백질 결합 자세 예측 방법을 알려줄 수 있어?,SPECIFIC_TASK,DOCKING,S_DOCKING_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q233,연구에서 화합물의 단백질 결합 자세 예측을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DOCKING,S_DOCKING_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q234,화합물의 단백질 결합 자세 예측에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DOCKING,S_DOCKING_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q235,화합물의 단백질 결합 자세 예측을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DOCKING,S_DOCKING_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q241,후보 화합물들의 도킹 점수 비교를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DOCKING,S_DOCKING_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q242,후보 화합물들의 도킹 점수 비교 방법을 알려줄 수 있어?,SPECIFIC_TASK,DOCKING,S_DOCKING_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q243,연구에서 후보 화합물들의 도킹 점수 비교를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DOCKING,S_DOCKING_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q244,후보 화합물들의 도킹 점수 비교에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DOCKING,S_DOCKING_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q245,후보 화합물들의 도킹 점수 비교를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DOCKING,S_DOCKING_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q246,특정 결합 부위에서 리간드 포즈 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DOCKING,S_DOCKING_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q247,특정 결합 부위에서 리간드 포즈 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,DOCKING,S_DOCKING_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q248,연구에서 특정 결합 부위에서 리간드 포즈 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DOCKING,S_DOCKING_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q249,특정 결합 부위에서 리간드 포즈 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DOCKING,S_DOCKING_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q250,특정 결합 부위에서 리간드 포즈 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DOCKING,S_DOCKING_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q251,단백질과 약물의 도킹 시뮬레이션을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,DOCKING,S_DOCKING_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q252,단백질과 약물의 도킹 시뮬레이션 방법을 알려줄 수 있어?,SPECIFIC_TASK,DOCKING,S_DOCKING_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q253,연구에서 단백질과 약물의 도킹 시뮬레이션을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,DOCKING,S_DOCKING_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q254,단백질과 약물의 도킹 시뮬레이션에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,DOCKING,S_DOCKING_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q255,단백질과 약물의 도킹 시뮬레이션을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,DOCKING,S_DOCKING_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q256,단백질 복합체의 분자 동역학 시뮬레이션을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,MD,S_MD_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q257,단백질 복합체의 분자 동역학 시뮬레이션 방법을 알려줄 수 있어?,SPECIFIC_TASK,MD,S_MD_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q258,연구에서 단백질 복합체의 분자 동역학 시뮬레이션을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,MD,S_MD_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q259,단백질 복합체의 분자 동역학 시뮬레이션에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,MD,S_MD_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q260,단백질 복합체의 분자 동역학 시뮬레이션을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,MD,S_MD_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q261,시뮬레이션 궤적의 RMSD 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,MD,S_MD_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q262,시뮬레이션 궤적의 RMSD 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,MD,S_MD_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q263,연구에서 시뮬레이션 궤적의 RMSD 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,MD,S_MD_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q264,시뮬레이션 궤적의 RMSD 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,MD,S_MD_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q265,시뮬레이션 궤적의 RMSD 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,MD,S_MD_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q266,아미노산 잔기별 RMSF 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,MD,S_MD_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q267,아미노산 잔기별 RMSF 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,MD,S_MD_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q268,연구에서 아미노산 잔기별 RMSF 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,MD,S_MD_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q269,아미노산 잔기별 RMSF 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,MD,S_MD_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q270,아미노산 잔기별 RMSF 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,MD,S_MD_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q271,시간에 따른 단백질 구조 변화 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,MD,S_MD_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q272,시간에 따른 단백질 구조 변화 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,MD,S_MD_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q273,연구에서 시간에 따른 단백질 구조 변화 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,MD,S_MD_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q274,시간에 따른 단백질 구조 변화 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,MD,S_MD_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q275,시간에 따른 단백질 구조 변화 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,MD,S_MD_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q281,PDB 단백질 구조의 3차원 시각화를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q282,PDB 단백질 구조의 3차원 시각화 방법을 알려줄 수 있어?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q283,연구에서 PDB 단백질 구조의 3차원 시각화를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q284,PDB 단백질 구조의 3차원 시각화에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q285,PDB 단백질 구조의 3차원 시각화를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q286,단백질과 리간드의 결합 구조 표시를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q287,단백질과 리간드의 결합 구조 표시 방법을 알려줄 수 있어?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q288,연구에서 단백질과 리간드의 결합 구조 표시를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q289,단백질과 리간드의 결합 구조 표시에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q290,단백질과 리간드의 결합 구조 표시를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q296,분자 구조의 회전 및 확대 관찰을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q297,분자 구조의 회전 및 확대 관찰 방법을 알려줄 수 있어?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q298,연구에서 분자 구조의 회전 및 확대 관찰을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q299,분자 구조의 회전 및 확대 관찰에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q300,분자 구조의 회전 및 확대 관찰을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q301,단백질 복합체의 3D 구조 비교를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q302,단백질 복합체의 3D 구조 비교 방법을 알려줄 수 있어?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q303,연구에서 단백질 복합체의 3D 구조 비교를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q304,단백질 복합체의 3D 구조 비교에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q305,단백질 복합체의 3D 구조 비교를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,STRUCTURE_VIS,S_STRUCTURE_VIS_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q306,차등발현 유전자 분석을 하고 이어서 공동발현 모듈 탐색을 하고 싶어.,SPECIFIC_TASK,DEG|COEXPRESSION,M_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q307,차등발현 유전자 분석하고 공동발현 모듈 탐색까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,DEG|COEXPRESSION,M_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q308,차등발현 유전자 분석부터 공동발현 모듈 탐색까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,DEG|COEXPRESSION,M_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q309,먼저 차등발현 유전자 분석을 한 다음 공동발현 모듈 탐색을 하려고 해.,SPECIFIC_TASK,DEG|COEXPRESSION,M_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q310,차등발현 유전자 분석도 해야 하고 공동발현 모듈 탐색도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,DEG|COEXPRESSION,M_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q311,차등발현 유전자 검출을 하고 이어서 관련 경로 풍부도 분석을 하고 싶어.,SPECIFIC_TASK,DEG|ENRICHMENT,M_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q312,차등발현 유전자 검출하고 관련 경로 풍부도 분석까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,DEG|ENRICHMENT,M_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q313,차등발현 유전자 검출부터 관련 경로 풍부도 분석까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,DEG|ENRICHMENT,M_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q314,먼저 차등발현 유전자 검출을 한 다음 관련 경로 풍부도 분석을 하려고 해.,SPECIFIC_TASK,DEG|ENRICHMENT,M_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q315,차등발현 유전자 검출도 해야 하고 관련 경로 풍부도 분석도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,DEG|ENRICHMENT,M_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q316,차등발현 유전자 탐색을 하고 이어서 관련 단백질 네트워크 분석을 하고 싶어.,SPECIFIC_TASK,DEG|PPI,M_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q317,차등발현 유전자 탐색하고 관련 단백질 네트워크 분석까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,DEG|PPI,M_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q318,차등발현 유전자 탐색부터 관련 단백질 네트워크 분석까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,DEG|PPI,M_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q319,먼저 차등발현 유전자 탐색을 한 다음 관련 단백질 네트워크 분석을 하려고 해.,SPECIFIC_TASK,DEG|PPI,M_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q320,차등발현 유전자 탐색도 해야 하고 관련 단백질 네트워크 분석도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,DEG|PPI,M_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q321,공동발현 모듈 분석을 하고 이어서 모듈의 기능 풍부도 분석을 하고 싶어.,SPECIFIC_TASK,COEXPRESSION|ENRICHMENT,M_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q322,공동발현 모듈 분석하고 모듈의 기능 풍부도 분석까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,COEXPRESSION|ENRICHMENT,M_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q323,공동발현 모듈 분석부터 모듈의 기능 풍부도 분석까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,COEXPRESSION|ENRICHMENT,M_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q324,먼저 공동발현 모듈 분석을 한 다음 모듈의 기능 풍부도 분석을 하려고 해.,SPECIFIC_TASK,COEXPRESSION|ENRICHMENT,M_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q325,공동발현 모듈 분석도 해야 하고 모듈의 기능 풍부도 분석도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,COEXPRESSION|ENRICHMENT,M_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q326,공동발현 유전자 탐색을 하고 이어서 단백질 상호작용 네트워크 분석을 하고 싶어.,SPECIFIC_TASK,COEXPRESSION|PPI,M_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q327,공동발현 유전자 탐색하고 단백질 상호작용 네트워크 분석까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,COEXPRESSION|PPI,M_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q328,공동발현 유전자 탐색부터 단백질 상호작용 네트워크 분석까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,COEXPRESSION|PPI,M_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q329,먼저 공동발현 유전자 탐색을 한 다음 단백질 상호작용 네트워크 분석을 하려고 해.,SPECIFIC_TASK,COEXPRESSION|PPI,M_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q330,공동발현 유전자 탐색도 해야 하고 단백질 상호작용 네트워크 분석도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,COEXPRESSION|PPI,M_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q331,질병 관련 유전자 탐색을 하고 이어서 단백질 네트워크 분석을 하고 싶어.,SPECIFIC_TASK,DISEASE_GENE|PPI,M_06,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q332,질병 관련 유전자 탐색하고 단백질 네트워크 분석까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,DISEASE_GENE|PPI,M_06,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q333,질병 관련 유전자 탐색부터 단백질 네트워크 분석까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,DISEASE_GENE|PPI,M_06,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q334,먼저 질병 관련 유전자 탐색을 한 다음 단백질 네트워크 분석을 하려고 해.,SPECIFIC_TASK,DISEASE_GENE|PPI,M_06,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q335,질병 관련 유전자 탐색도 해야 하고 단백질 네트워크 분석도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,DISEASE_GENE|PPI,M_06,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q336,질병 관련 유전자 수집을 하고 이어서 유전자 기능 풍부도 분석을 하고 싶어.,SPECIFIC_TASK,DISEASE_GENE|ENRICHMENT,M_07,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q337,질병 관련 유전자 수집하고 유전자 기능 풍부도 분석까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,DISEASE_GENE|ENRICHMENT,M_07,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q338,질병 관련 유전자 수집부터 유전자 기능 풍부도 분석까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,DISEASE_GENE|ENRICHMENT,M_07,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q339,먼저 질병 관련 유전자 수집을 한 다음 유전자 기능 풍부도 분석을 하려고 해.,SPECIFIC_TASK,DISEASE_GENE|ENRICHMENT,M_07,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q340,질병 관련 유전자 수집도 해야 하고 유전자 기능 풍부도 분석도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,DISEASE_GENE|ENRICHMENT,M_07,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q341,질병 관련 유전자 조사를 하고 이어서 화합물 표적 후보 탐색을 하고 싶어.,SPECIFIC_TASK,DISEASE_GENE|COMPOUND_TARGET,M_08,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q342,질병 관련 유전자 조사하고 화합물 표적 후보 탐색까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,DISEASE_GENE|COMPOUND_TARGET,M_08,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q343,질병 관련 유전자 조사부터 화합물 표적 후보 탐색까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,DISEASE_GENE|COMPOUND_TARGET,M_08,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q344,먼저 질병 관련 유전자 조사를 한 다음 화합물 표적 후보 탐색을 하려고 해.,SPECIFIC_TASK,DISEASE_GENE|COMPOUND_TARGET,M_08,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q345,질병 관련 유전자 조사도 해야 하고 화합물 표적 후보 탐색도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,DISEASE_GENE|COMPOUND_TARGET,M_08,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q346,약물 표적 단백질 탐색을 하고 이어서 표적 간 상호작용 분석을 하고 싶어.,SPECIFIC_TASK,COMPOUND_TARGET|PPI,M_09,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q347,약물 표적 단백질 탐색하고 표적 간 상호작용 분석까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,COMPOUND_TARGET|PPI,M_09,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q348,약물 표적 단백질 탐색부터 표적 간 상호작용 분석까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,COMPOUND_TARGET|PPI,M_09,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q349,먼저 약물 표적 단백질 탐색을 한 다음 표적 간 상호작용 분석을 하려고 해.,SPECIFIC_TASK,COMPOUND_TARGET|PPI,M_09,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q350,약물 표적 단백질 탐색도 해야 하고 표적 간 상호작용 분석도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,COMPOUND_TARGET|PPI,M_09,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q351,화합물 표적 후보 탐색을 하고 이어서 표적과의 분자 도킹을 하고 싶어.,SPECIFIC_TASK,COMPOUND_TARGET|DOCKING,M_10,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q352,화합물 표적 후보 탐색하고 표적과의 분자 도킹까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,COMPOUND_TARGET|DOCKING,M_10,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q353,화합물 표적 후보 탐색부터 표적과의 분자 도킹까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,COMPOUND_TARGET|DOCKING,M_10,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q354,먼저 화합물 표적 후보 탐색을 한 다음 표적과의 분자 도킹을 하려고 해.,SPECIFIC_TASK,COMPOUND_TARGET|DOCKING,M_10,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q355,화합물 표적 후보 탐색도 해야 하고 표적과의 분자 도킹도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,COMPOUND_TARGET|DOCKING,M_10,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q356,단백질 네트워크 분석을 하고 이어서 관련 경로 풍부도 분석을 하고 싶어.,SPECIFIC_TASK,PPI|ENRICHMENT,M_11,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q357,단백질 네트워크 분석하고 관련 경로 풍부도 분석까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,PPI|ENRICHMENT,M_11,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q358,단백질 네트워크 분석부터 관련 경로 풍부도 분석까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,PPI|ENRICHMENT,M_11,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q359,먼저 단백질 네트워크 분석을 한 다음 관련 경로 풍부도 분석을 하려고 해.,SPECIFIC_TASK,PPI|ENRICHMENT,M_11,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q360,단백질 네트워크 분석도 해야 하고 관련 경로 풍부도 분석도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,PPI|ENRICHMENT,M_11,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q361,단백질 네트워크 분석을 하고 이어서 허브 단백질 구조 시각화를 하고 싶어.,SPECIFIC_TASK,PPI|STRUCTURE_VIS,M_12,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q362,단백질 네트워크 분석하고 허브 단백질 구조 시각화까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,PPI|STRUCTURE_VIS,M_12,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q363,단백질 네트워크 분석부터 허브 단백질 구조 시각화까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,PPI|STRUCTURE_VIS,M_12,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q364,먼저 단백질 네트워크 분석을 한 다음 허브 단백질 구조 시각화를 하려고 해.,SPECIFIC_TASK,PPI|STRUCTURE_VIS,M_12,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q365,단백질 네트워크 분석도 해야 하고 허브 단백질 구조 시각화도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,PPI|STRUCTURE_VIS,M_12,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q366,화합물 결합 자세 예측을 하고 이어서 분자 동역학 시뮬레이션을 하고 싶어.,SPECIFIC_TASK,DOCKING|MD,M_13,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q367,화합물 결합 자세 예측하고 분자 동역학 시뮬레이션까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,DOCKING|MD,M_13,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q368,화합물 결합 자세 예측부터 분자 동역학 시뮬레이션까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,DOCKING|MD,M_13,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q369,먼저 화합물 결합 자세 예측을 한 다음 분자 동역학 시뮬레이션을 하려고 해.,SPECIFIC_TASK,DOCKING|MD,M_13,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q370,화합물 결합 자세 예측도 해야 하고 분자 동역학 시뮬레이션도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,DOCKING|MD,M_13,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q371,분자 도킹 분석을 하고 이어서 결합 구조 시각화를 하고 싶어.,SPECIFIC_TASK,DOCKING|STRUCTURE_VIS,M_14,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q372,분자 도킹 분석하고 결합 구조 시각화까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,DOCKING|STRUCTURE_VIS,M_14,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q373,분자 도킹 분석부터 결합 구조 시각화까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,DOCKING|STRUCTURE_VIS,M_14,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q374,먼저 분자 도킹 분석을 한 다음 결합 구조 시각화를 하려고 해.,SPECIFIC_TASK,DOCKING|STRUCTURE_VIS,M_14,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q375,분자 도킹 분석도 해야 하고 결합 구조 시각화도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,DOCKING|STRUCTURE_VIS,M_14,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q381,항암 후보 약물 발굴 연구를 시작하려는데 전체 과정을 알려줘.,BROAD_GOAL,,B_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q382,항암 후보 약물 발굴 연구에 필요한 분석 순서를 설계하고 싶어.,BROAD_GOAL,,B_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q383,항암 후보 약물 발굴 연구를 처음부터 계획하려면 어떻게 해야 해?,BROAD_GOAL,,B_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q384,항암 후보 약물 발굴 연구용 분석 워크플로를 추천해줘.,BROAD_GOAL,,B_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q385,질병 치료 표적 발굴 연구를 시작하려는데 전체 과정을 알려줘.,BROAD_GOAL,,B_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q386,질병 치료 표적 발굴 연구에 필요한 분석 순서를 설계하고 싶어.,BROAD_GOAL,,B_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q387,질병 치료 표적 발굴 연구를 처음부터 계획하려면 어떻게 해야 해?,BROAD_GOAL,,B_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q388,질병 치료 표적 발굴 연구용 분석 워크플로를 추천해줘.,BROAD_GOAL,,B_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q389,천연물의 작용 기전 연구를 시작하려는데 전체 과정을 알려줘.,BROAD_GOAL,,B_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q390,천연물의 작용 기전 연구에 필요한 분석 순서를 설계하고 싶어.,BROAD_GOAL,,B_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q391,천연물의 작용 기전 연구를 처음부터 계획하려면 어떻게 해야 해?,BROAD_GOAL,,B_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q392,천연물의 작용 기전 연구용 분석 워크플로를 추천해줘.,BROAD_GOAL,,B_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q393,네트워크 약리학 기반 연구를 시작하려는데 전체 과정을 알려줘.,BROAD_GOAL,,B_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q394,네트워크 약리학 기반 연구에 필요한 분석 순서를 설계하고 싶어.,BROAD_GOAL,,B_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q395,네트워크 약리학 기반 연구를 처음부터 계획하려면 어떻게 해야 해?,BROAD_GOAL,,B_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q396,네트워크 약리학 기반 연구용 분석 워크플로를 추천해줘.,BROAD_GOAL,,B_04,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q397,신약 후보의 계산 분석 연구를 시작하려는데 전체 과정을 알려줘.,BROAD_GOAL,,B_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q398,신약 후보의 계산 분석 연구에 필요한 분석 순서를 설계하고 싶어.,BROAD_GOAL,,B_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q399,신약 후보의 계산 분석 연구를 처음부터 계획하려면 어떻게 해야 해?,BROAD_GOAL,,B_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q400,신약 후보의 계산 분석 연구용 분석 워크플로를 추천해줘.,BROAD_GOAL,,B_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q406,유전자 분석 좀 도와줘.,NEEDS_CLARIFICATION,,C_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q407,유전자 분석을 하고 싶은데 뭘 해야 해?,NEEDS_CLARIFICATION,,C_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q408,유전자 분석 관련 프로그램은 뭐가 좋아?,NEEDS_CLARIFICATION,,C_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q409,유전자 분석 어떻게 하는지 알려줘.,NEEDS_CLARIFICATION,,C_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q410,유전자 분석용 도구 추천해줘.,NEEDS_CLARIFICATION,,C_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q411,약물 분석 좀 도와줘.,NEEDS_CLARIFICATION,,C_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q412,약물 분석을 하고 싶은데 뭘 해야 해?,NEEDS_CLARIFICATION,,C_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q413,약물 분석 관련 프로그램은 뭐가 좋아?,NEEDS_CLARIFICATION,,C_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q414,약물 분석 어떻게 하는지 알려줘.,NEEDS_CLARIFICATION,,C_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q415,약물 분석용 도구 추천해줘.,NEEDS_CLARIFICATION,,C_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q421,생물정보학 분석 좀 도와줘.,NEEDS_CLARIFICATION,,C_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q422,생물정보학 분석을 하고 싶은데 뭘 해야 해?,NEEDS_CLARIFICATION,,C_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q423,생물정보학 분석 관련 프로그램은 뭐가 좋아?,NEEDS_CLARIFICATION,,C_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q424,생물정보학 분석 어떻게 하는지 알려줘.,NEEDS_CLARIFICATION,,C_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q425,생물정보학 분석용 도구 추천해줘.,NEEDS_CLARIFICATION,,C_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q426,현미경 세포 영상 분할을 하고 싶어. 어떤 도구가 필요해?,OUT_OF_SCOPE,,O_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q427,현미경 세포 영상 분할 방법을 알려줄 수 있어?,OUT_OF_SCOPE,,O_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q428,연구에서 현미경 세포 영상 분할을 해야 하는데 뭘 쓰면 될까?,OUT_OF_SCOPE,,O_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q429,현미경 세포 영상 분할에 적합한 분석 프로그램을 추천해줘.,OUT_OF_SCOPE,,O_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q430,현미경 세포 영상 분할을 진행하려면 어떤 분석부터 시작해야 해?,OUT_OF_SCOPE,,O_01,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q431,흉부 CT 영상 질병 분류를 하고 싶어. 어떤 도구가 필요해?,OUT_OF_SCOPE,,O_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q432,흉부 CT 영상 질병 분류 방법을 알려줄 수 있어?,OUT_OF_SCOPE,,O_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q433,연구에서 흉부 CT 영상 질병 분류를 해야 하는데 뭘 쓰면 될까?,OUT_OF_SCOPE,,O_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q434,흉부 CT 영상 질병 분류에 적합한 분석 프로그램을 추천해줘.,OUT_OF_SCOPE,,O_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q435,흉부 CT 영상 질병 분류를 진행하려면 어떤 분석부터 시작해야 해?,OUT_OF_SCOPE,,O_02,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q436,아미노산 서열 기반 단백질 구조 예측을 하고 싶어. 어떤 도구가 필요해?,OUT_OF_SCOPE,,O_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q437,아미노산 서열 기반 단백질 구조 예측 방법을 알려줄 수 있어?,OUT_OF_SCOPE,,O_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q438,연구에서 아미노산 서열 기반 단백질 구조 예측을 해야 하는데 뭘 쓰면 될까?,OUT_OF_SCOPE,,O_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q439,아미노산 서열 기반 단백질 구조 예측에 적합한 분석 프로그램을 추천해줘.,OUT_OF_SCOPE,,O_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q440,아미노산 서열 기반 단백질 구조 예측을 진행하려면 어떤 분석부터 시작해야 해?,OUT_OF_SCOPE,,O_03,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q446,유전체 변이 호출을 하고 싶어. 어떤 도구가 필요해?,OUT_OF_SCOPE,,O_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q447,유전체 변이 호출 방법을 알려줄 수 있어?,OUT_OF_SCOPE,,O_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q448,연구에서 유전체 변이 호출을 해야 하는데 뭘 쓰면 될까?,OUT_OF_SCOPE,,O_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q449,유전체 변이 호출에 적합한 분석 프로그램을 추천해줘.,OUT_OF_SCOPE,,O_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요
+Q450,유전체 변이 호출을 진행하려면 어떤 분석부터 시작해야 해?,OUT_OF_SCOPE,,O_05,draft,자동 생성 초안 - 의미 및 라벨 검토 필요

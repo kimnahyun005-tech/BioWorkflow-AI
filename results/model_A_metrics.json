@@ -1,0 +1,17 @@
+{
+  "model": "A_word_tfidf_logistic_regression",
+  "train_rows": 352,
+  "validation_rows": 98,
+  "intent_validation_rows": 78,
+  "threshold": 0.5,
+  "request_type": {
+    "accuracy": 0.9897959183673469,
+    "macro_f1": 0.9706298655343242
+  },
+  "intent": {
+    "micro_f1": 0.8950276243093923,
+    "macro_f1": 0.8941541833602807,
+    "samples_f1": 0.8222222222222221,
+    "exact_match_accuracy": 0.7692307692307693
+  }
+}

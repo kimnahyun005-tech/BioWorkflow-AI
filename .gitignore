@@ -1,0 +1,117 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+conda-env/
+*.egg-info/
+
+# Secrets and credentials - DO NOT upload
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+id_rsa*
+id_ed25519*
+credentials.json
+service-account*.json
+*secret*.json
+*.token
+
+# Large/sensitive local artifacts
+models/
+*.joblib
+*.pickle
+*.pkl
+*.h5
+*.weights.h5
+*.onnx
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.rar
+
+# Local raw data, caches, generated files
+data/raw/
+data/private/
+data/downloads/
+data/cache/
+cache/
+tmp/
+temp/
+logs/
+*.log
+results/step*_development/
+results/step35_holdout/
+results/step39_holdout/
+
+# Local backup files and generated iterations
+*before_step*.py
+*backup*.py
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Reports, code, vocab.json, small curated data and selected evaluation
+# summaries may be committed intentionally after manual review.
+
+# ===========================
+# Submission cleanup
+# ===========================
+
+# Editor / local settings
+.vscode/
+.idea/
+
+# Backup files
+backup_*/
+*_before_*.py
+src/app_step*.py
+src/intent_rules_broken_*.py
+src/intent_rules_step30.py
+
+# Old guides / checksums
+/STEP*.md
+/CHECKSUMS*.txt
+
+# Data: keep only selected reproducibility files
+data/*
+!data/train.csv
+!data/val.csv
+!data/train_balanced.csv
+!data/val_balanced.csv
+!data/step39_holdout_60.csv
+!data/step39_dialogue_16.csv
+
+# Intermediate results
+results/
+example_results/
+
+# Local files
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+
+# Model files
+models/
+*.joblib
+*.pkl
+*.cbm
+

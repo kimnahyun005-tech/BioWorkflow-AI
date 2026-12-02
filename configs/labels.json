@@ -1,0 +1,20 @@
+
+{
+  "intent_labels": [
+    "DEG",
+    "COEXPRESSION",
+    "DISEASE_GENE",
+    "COMPOUND_TARGET",
+    "PPI",
+    "ENRICHMENT",
+    "DOCKING",
+    "MD",
+    "STRUCTURE_VIS"
+  ],
+  "request_types": [
+    "SPECIFIC_TASK",
+    "BROAD_GOAL",
+    "NEEDS_CLARIFICATION",
+    "OUT_OF_SCOPE"
+  ]
+}

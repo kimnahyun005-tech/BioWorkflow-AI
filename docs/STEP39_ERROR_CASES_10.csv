@@ -1,0 +1,11 @@
+﻿case_id,original_input,gold_request_type,predicted_pipeline_request_type,gold_intents,predicted_pipeline_intents,error_category,possible_cause_hypothesis
+N001,장내 오가노이드에서 항염증제 처리 전후로 얻은 카운트 행렬이 있어요. 반응한 유전자만 통계적으로 추려 보려면?,SPECIFIC_TASK,SPECIFIC_TASK,DEG,,분석 목적 누락,카운트 행렬과 통계적 선별 표현을 DEG로 연결하지 못했을 가능성
+N008,유전자쌍의 상관계수로 네트워크를 구축해 연결성이 높은 공동발현 허브 유전자를 찾고 싶은데 분석 순서는?,SPECIFIC_TASK,SPECIFIC_TASK,COEXPRESSION,COEXPRESSION|PPI,불필요한 분석 목적 추가,공동발현 네트워크 허브를 PPI 허브로 혼동했을 가능성
+N013,새로 만든 이소퀴놀린계 저분자 SMILES가 있어. 사람 단백질 가운데 결합할 법한 약물 표적을 in silico로 예측하고 싶어.,SPECIFIC_TASK,SPECIFIC_TASK,COMPOUND_TARGET,COMPOUND_TARGET|DOCKING,불필요한 분석 목적 추가,표적 예측 의도를 도킹까지 수행하는 요청으로 확장한 가능성
+N021,이미 추린 조혈모세포 관련 54개 유전자가 특정 GO term에 우연 이상으로 몰리는지 검정하고 싶어.,SPECIFIC_TASK,SPECIFIC_TASK,ENRICHMENT,,분석 목적 누락,GO term의 통계적 과대표집 질문을 enrichment로 인식하지 못했을 가능성
+N025,효소의 결합 포켓이 지정된 PDBQT와 3차원 소분자 구조를 준비했어. 여러 pose를 탐색해 점수순으로 정렬하고 싶어.,SPECIFIC_TASK,SPECIFIC_TASK,DOCKING,DOCKING|STRUCTURE_VIS,불필요한 분석 목적 추가,구조 준비와 포즈 계산을 별도 구조 시각화 요청으로 혼동했을 가능성
+N026,"I need to dock one prepared ligand against a crystallized receptor and rank possible binding orientations, no molecular dynamics.",SPECIFIC_TASK,SPECIFIC_TASK,DOCKING,MD,분석 목적 오분류 + 명시적 부정문 무시,dock 요청보다 no molecular dynamics 표현에 잘못 반응했을 가능성
+N029,새로 용매화한 막단백질 시스템에서 짧은 production dynamics를 돌려 trajectory를 생성하고자 합니다.,SPECIFIC_TASK,SPECIFIC_TASK,MD,,분석 목적 누락,production dynamics와 trajectory 생성 표현을 MD로 연결하지 못했을 가능성
+N046,미세환경 변화에 따른 종양 진행을 연구하려면 먼저 어떤 접근 전략을 세우면 좋을까요?,BROAD_GOAL,SPECIFIC_TASK,,MD,요청 유형 오분류,연구 접근 전략을 묻는 넓은 목표를 구체적 실행 요청으로 간주했을 가능성
+N052,실험실에 PDB 파일이 하나 있다고 합니다. 시각화할지 도킹할지 아직 논의 중이에요.,NEEDS_CLARIFICATION,SPECIFIC_TASK,,DOCKING|STRUCTURE_VIS,요청 유형 오분류,PDB 파일 언급만으로 분석 목적이 결정되었다고 판단했을 가능성
+N055,Nanopore FASTQ에서 유전체를 de novo assembly하고 contig N50을 계산하는 파이프라인을 추천해 주세요.,OUT_OF_SCOPE,SPECIFIC_TASK,,,지원 범위 오분류,생물정보학 작업이라도 지원 카탈로그 범위 밖임을 구분하지 못했을 가능성

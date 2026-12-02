@@ -1,0 +1,11 @@
+﻿id,text,intent_labels,A_pred,B_pred,C_pred,error_category,scenario_group,review_note
+Q027,발현 변화 양상이 비슷한 유전자 집합을 찾고 싶어,COEXPRESSION,DEG|COEXPRESSION,,,세 모델 모두 오답,NEW_008,
+Q034,특정 물질이 작용할 가능성이 있는 표적을 예측하고 싶어,COMPOUND_TARGET,DOCKING,DOCKING,DOCKING,세 모델 모두 오답,NEW_015,
+Q035,신약 후보 물질과 관련된 단백질 목록을 조사해줘,COMPOUND_TARGET,,,,세 모델 모두 오답,NEW_016,
+Q048,분자동역학으로 복합체의 구조 변화를 살펴보고 싶어,MD,MD|STRUCTURE_VIS,MD|STRUCTURE_VIS,MD|STRUCTURE_VIS,세 모델 모두 오답,NEW_029,
+Q056,단백질 네트워크의 허브를 찾고 그 단백질 구조도 보여줘,PPI|STRUCTURE_VIS,PPI,PPI,PPI,세 모델 모두 오답,NEW_037,
+Q107,발현 패턴이 비슷한 유전자 군집 탐색 방법을 알려줄 수 있어?,COEXPRESSION,,,,세 모델 모두 오답,S_COEXPRESSION_01,
+Q191,단백질 간 기능적 연관성 조사를 하고 싶어. 어떤 도구가 필요해?,PPI,,,,세 모델 모두 오답,S_PPI_03,
+Q245,후보 화합물들의 도킹 점수 비교를 진행하려면 어떤 분석부터 시작해야 해?,DOCKING,DOCKING,,DOCKING,"B 오답, C 정답",S_DOCKING_03,
+Q181,단백질 상호작용 네트워크 구축을 하고 싶어. 어떤 도구가 필요해?,PPI,PPI,COEXPRESSION|PPI,COEXPRESSION|PPI,"A 정답, C 오답",S_PPI_01,
+Q031,유방암과 관련 있다고 보고된 유전자를 찾아줘,DISEASE_GENE,DEG|DISEASE_GENE,DISEASE_GENE,DISEASE_GENE,A 또는 B 오답,NEW_012,

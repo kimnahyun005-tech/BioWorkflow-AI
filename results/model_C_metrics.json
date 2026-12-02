@@ -1,0 +1,19 @@
+{
+  "model": "C_char_ngram_with_augmentation",
+  "original_train_rows": 352,
+  "augmented_rows": 351,
+  "total_train_rows": 703,
+  "validation_rows": 98,
+  "threshold": 0.5,
+  "augmentation": "one spacing removal or character swap",
+  "request_type": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "intent": {
+    "micro_f1": 0.9032258064516129,
+    "macro_f1": 0.9058193637436275,
+    "samples_f1": 0.8418803418803419,
+    "exact_match_accuracy": 0.782051282051282
+  }
+}

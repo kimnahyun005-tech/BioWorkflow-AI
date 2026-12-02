@@ -1,0 +1,21 @@
+{
+  "model": "B_char_ngram_tfidf_logistic_regression",
+  "ngram_range": [
+    2,
+    4
+  ],
+  "train_rows": 352,
+  "validation_rows": 98,
+  "intent_validation_rows": 78,
+  "threshold": 0.5,
+  "request_type": {
+    "accuracy": 0.9897959183673469,
+    "macro_f1": 0.9706298655343242
+  },
+  "intent": {
+    "micro_f1": 0.8791208791208791,
+    "macro_f1": 0.8793852503529923,
+    "samples_f1": 0.7905982905982907,
+    "exact_match_accuracy": 0.7307692307692307
+  }
+}
