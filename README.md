@@ -40,24 +40,24 @@ BioWorkflow AI는 사용자 문장의 **요청 유형(4종)**을 분류하고, �
 
 | 구성 | 역할 |
 |---|---|
-| Model A | 기준선 텍스트 분류 모델 |
-| Model B | 비교 텍스트 분류 모델 |
-| Model C | 입력 변형에 대한 강건성 개선 실험 모델. 기존 기록상 띄어쓰기 219건·단어 교체 132건의 증강 사용 |
+| Model A | **단어 1-gram TF-IDF + Logistic Regression** 기준선 |
+| Model B | **문자 2~4-gram TF-IDF + 동일 Logistic Regression** |
+| Model C | Model B와 동일한 특징·분류기를 유지하고 **Train 데이터만 351건 증강**(띄어쓰기 제거 219건·글자 교환 132건; 총 학습 문장 703건) |
 | 최종 통합 시스템 | Model C + 분석 목적 후처리 + 요청 유형/완료 작업/데이터 보유 상태 처리 + 도구 카탈로그 |
 
 학습 스크립트: `src/train_model_a.py`, `src/train_model_b.py`, `src/train_model_c.py`. 평가·규칙 코드는 `src/evaluate_*.py`, `src/intent_rules.py`, `src/intent_refinement_step33_2.py`, `src/scope_guard.py`, `src/step36_semantic_cues.py`, `src/step37_request_type.py`, `src/step38_context_hints.py` 등으로 구분된다.
 
-**실험 구분:** A/B/C 학습 모델 간 비교와 C에 규칙을 추가한 통합 시스템 비교는 별도 조건이다. 입력 증강의 세부 구현 및 A/B/C 사이에서 달라진 하이퍼파라미터는 각 학습 스크립트 원본을 기준으로 확인해야 하며, 규칙 후처리의 향상을 모델 재학습 성능으로 표시하지 않는다.
+**실험 구분:** A/B/C 학습 모델 간 비교와 C에 규칙을 추가한 통합 시스템 비교는 별도 조건이다. 원본 스크립트 재실행으로 A→B 특징 표현 방식만 변경, B→C 증강 적용 여부만 변경됨을 확인하였으며, 규칙 후처리의 향상을 모델 재학습 성능으로 표시하지 않는다.
 
 ### 기존 Validation 측정 기록
 
 | 지표 | A | B | C |
 |---|---:|---:|---:|
 | 요청 유형 Accuracy | 0.9898 | 0.9898 | 1.0000 |
-| 분석 목적 Macro-F1 | 0.9022 | 0.8794 | 0.9058 |
-| 분석 목적 Exact Match | 0.7830 | 0.7308 | 0.7821 |
+| 분석 목적 Macro-F1 | **0.8942** | 0.8794 | **0.9058** |
+| 분석 목적 Exact Match | **0.7692** | 0.7308 | **0.7821** |
 
-이 표는 개발 시 저장된 실험 기록으로, 아래 **최종 신규 홀드아웃의 최초 결과**와 섞지 않는다. 코드·Validation 원본 출력과 비교 조건을 확인하려면 `results/model_A_metrics.json` 등 저장 실험 파일을 참조한다.
+이 표는 제출된 A/B/C 학습 스크립트를 **별도 임시 폴더에서 순서대로 재실행**한 결과이다. 저장된 `results/model_A/B/C_metrics.json` 및 분석 목적 예측 CSV를 독립 재집계한 수치와 모두 일치하였다. Model A의 이전 문서 초안 값(0.9022·0.7830)은 현 제출본과 달라 바로잡았다. **아래 최종 신규 홀드아웃 최초 결과와는 다른 평가셋**이다.
 
 ## 4. 최초 신규 홀드아웃 평가 (60문장)
 
@@ -97,7 +97,14 @@ $env:PYTHONPATH = (Get-Location).Path
 python .\src\workflow_engine.py --text "암 조직과 정상 조직에서 발현이 다른 유전자를 찾고 싶어"
 ```
 
-실행 시 `models/model_C_type.joblib`, `models/model_C_intent.joblib`, `models/model_C_labels.joblib` 등의 **로컬 학습 모델 파일이 필요**하다. 대용량 직렬화 모델은 저장소에 포함하지 않았다. 재생성이 필요하면 학습/전처리 스크립트와 `data/`의 학습 자료를 사용하되, 해당 파일별 세부 인자 및 출력 경로는 원본 학습 코드에서 확인해야 한다. 신뢰할 수 없는 출처의 `joblib` 파일은 로드하지 않는다.
+실행 시 `models/model_C_type.joblib`, `models/model_C_intent.joblib`, `models/model_C_labels.joblib` 등의 **로컬 학습 모델 파일이 필요**하다. 대용량 직렬화 모델은 저장소에 포함하지 않았다. GitHub에는 이미 `results/model_*_metrics.json`이 포함되어 있어 원래 학습 스크립트를 바로 실행하면 기존 결과 보호 검사에 의해 중단될 수 있다. 이를 피하려면 **분리된 임시 폴더에서 A→B→C를 차례대로 재학습하고 가중치만 `models/`에 복사하는 도우미**를 사용한다.
+
+```powershell
+$env:PYTHONPATH = (Get-Location).Path
+python .\scripts\retrain_models_for_submission.py
+```
+
+기존 모델 파일을 덮어쓰지 않도록 보호하며, 실험 지표가 저장된 결과와 동일한지 대조한다. 신뢰할 수 없는 출처의 `joblib` 파일은 로드하지 않는다.
 
 새 입력 5건 시연:
 
@@ -106,7 +113,7 @@ $env:PYTHONPATH = (Get-Location).Path
 python .\scripts\run_demo_5.py
 ```
 
-실행 기록은 [`docs/DEMO_5_ACTUAL_OUTPUT.md`](docs/DEMO_5_ACTUAL_OUTPUT.md)에 보관하고 **테스트 지표에 합산하지 않는다**. 로컬 실행 로그상 5건 모두 예외 없이 완료되었다.
+실제 출력의 **읽기 쉬운 검증 요약**은 [`docs/DEMO_5_VERIFIED_SUMMARY.md`](docs/DEMO_5_VERIFIED_SUMMARY.md)에서 볼 수 있다. 기존 [`docs/DEMO_5_ACTUAL_OUTPUT.md`](docs/DEMO_5_ACTUAL_OUTPUT.md)에는 한글 로그 인코딩 손상(치환 문자)이 있으므로 이를 그대로 완전한 결과라고 해석하면 안 된다. 5건 모두 프로세스 예외 없이 종료됐지만, **4건에서만 도구가 제시되었고 MD/RMSF 사례는 목적 미확정으로 추가 설명을 요청**했다. 새 입력 5건은 테스트 점수에 합산하지 않는다.
 
 ## 7. 재현 자료·구현 이력
 
