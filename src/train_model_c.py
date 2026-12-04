@@ -158,6 +158,7 @@ outputs = {
     "labels": MODEL_DIR / "model_C_labels.joblib",
     "metrics": RESULT_DIR / "model_C_metrics.json",
     "augmentation": RESULT_DIR / "model_C_augmentation.csv",
+    "type_predictions": RESULT_DIR / "model_C_type_predictions.csv",
     "predictions": RESULT_DIR / "model_C_intent_predictions.csv"
 }
 
@@ -358,6 +359,18 @@ review["exact_match"] = np.all(
 
 review.to_csv(
     outputs["predictions"],
+    index=False,
+    encoding="utf-8-sig"
+)
+
+# Model A/B와 동일한 형식의 Validation 요청 유형 예측 기록을 저장한다.
+type_review = val[["id", "text", "request_type"]].copy()
+type_review["predicted_type"] = type_pred
+type_review["type_correct"] = (
+    type_review["request_type"] == type_review["predicted_type"]
+)
+type_review.to_csv(
+    outputs["type_predictions"],
     index=False,
     encoding="utf-8-sig"
 )
