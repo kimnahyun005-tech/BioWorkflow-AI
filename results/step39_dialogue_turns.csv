@@ -1,0 +1,22 @@
+﻿scenario_id,turn,question_key,answer_text,expected_code,parsed_code,outcome
+F02,1,expression,정규화된 expression 값을 가지고 있어요.,normalized,normalized,ACCEPTED
+F03,1,coexp_data,네,yes,yes,ACCEPTED
+F04,1,coexp_data,네,yes,yes,ACCEPTED
+F05,1,ligand_input,SMILES 문자열만 있습니다.,smiles,smiles,ACCEPTED
+F05,2,protein_state,,,,NO_PREPARED_ANSWER
+F09,1,ligand_input,준비된 3D 리간드 구조를 가지고 있습니다.,ready_3d,ready_3d,ACCEPTED
+F09,2,protein_state,표적 단백질의 3D 구조가 있습니다.,structure,structure,ACCEPTED
+F09,3,binding_site,정했어,known,known,ACCEPTED
+F09,4,vis_structure,,,,NO_PREPARED_ANSWER
+F12,1,md_files,궤적과 토폴로지 둘 다 있어요.,both,both,ACCEPTED
+F12,2,md_reference,참조 구조와 원자 선택 기준은 정했습니다.,both,both,ACCEPTED
+F13,1,vis_structure,네,yes,yes,ACCEPTED
+F14,1,vis_structure,네,yes,yes,ACCEPTED
+F15,1,expression,RNA-seq count로 분석하겠습니다.,counts,counts,ACCEPTED
+F15,2,gene_list,선행 분석에서 생성할 예정입니다.,upstream,upstream,ACCEPTED
+F16,1,ligand_input,SDF 파일을 가지고 있어요.,sdf_mol,sdf_mol,ACCEPTED
+F16,2,ligand_3d,3D 좌표가 포함돼 있습니다.,yes,yes,ACCEPTED
+F16,3,protein_state,3D 구조가 있습니다.,structure,structure,ACCEPTED
+F16,4,target_structure_match,후보와 구조가 같은 표적입니다.,matched,matched,ACCEPTED
+F16,5,binding_site,네,known,known,ACCEPTED
+F16,6,md_rmsf_selection,네,yes,yes,ACCEPTED

@@ -1,0 +1,99 @@
+﻿id,text,request_type,predicted_type,type_correct
+Q001,암 조직과 정상 조직의 유전자 발현 차이를 알고 싶어,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q006,이 유전자들이 어떤 신호 전달 경로와 관련 있는지 알고 싶어,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q023,정상 세포와 암세포에서 차등발현 유전자를 검출하고 싶어,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q027,발현 변화 양상이 비슷한 유전자 집합을 찾고 싶어,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q031,유방암과 관련 있다고 보고된 유전자를 찾아줘,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q034,특정 물질이 작용할 가능성이 있는 표적을 예측하고 싶어,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q035,신약 후보 물질과 관련된 단백질 목록을 조사해줘,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q038,서로 기능적으로 연관된 단백질들의 네트워크를 보고 싶어,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q045,단백질 결합 포켓에 리간드가 어떻게 배치되는지 예측해줘,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q046,시뮬레이션 궤적으로 RMSD와 RMSF를 계산하고 싶어,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q048,분자동역학으로 복합체의 구조 변화를 살펴보고 싶어,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q056,단백질 네트워크의 허브를 찾고 그 단백질 구조도 보여줘,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q060,"약물의 표적 단백질을 찾고, 그 단백질들의 상호작용 네트워크를 분석하고 싶어",SPECIFIC_TASK,SPECIFIC_TASK,True
+Q080,질병 관련 후보 표적을 선별하고 후속 분석을 계획하고 싶어,BROAD_GOAL,SPECIFIC_TASK,False
+Q086,항암제 처리 전후 차등발현 유전자 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q087,항암제 처리 전후 차등발현 유전자 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q088,연구에서 항암제 처리 전후 차등발현 유전자 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q089,항암제 처리 전후 차등발현 유전자 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q090,항암제 처리 전후 차등발현 유전자 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q106,발현 패턴이 비슷한 유전자 군집 탐색을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q107,발현 패턴이 비슷한 유전자 군집 탐색 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q108,연구에서 발현 패턴이 비슷한 유전자 군집 탐색을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q109,발현 패턴이 비슷한 유전자 군집 탐색에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q110,발현 패턴이 비슷한 유전자 군집 탐색을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q126,공동발현 모듈에서 핵심 유전자 조사를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q127,공동발현 모듈에서 핵심 유전자 조사 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q128,연구에서 공동발현 모듈에서 핵심 유전자 조사를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q129,공동발현 모듈에서 핵심 유전자 조사에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q130,공동발현 모듈에서 핵심 유전자 조사를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q131,TNBC 관련 유전자 조사를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q132,TNBC 관련 유전자 조사 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q133,연구에서 TNBC 관련 유전자 조사를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q134,TNBC 관련 유전자 조사에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q135,TNBC 관련 유전자 조사를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q181,단백질 상호작용 네트워크 구축을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q182,단백질 상호작용 네트워크 구축 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q183,연구에서 단백질 상호작용 네트워크 구축을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q184,단백질 상호작용 네트워크 구축에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q185,단백질 상호작용 네트워크 구축을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q191,단백질 간 기능적 연관성 조사를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q192,단백질 간 기능적 연관성 조사 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q193,연구에서 단백질 간 기능적 연관성 조사를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q194,단백질 간 기능적 연관성 조사에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q195,단백질 간 기능적 연관성 조사를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q211,유전자 집합의 KEGG 경로 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q212,유전자 집합의 KEGG 경로 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q213,연구에서 유전자 집합의 KEGG 경로 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q214,유전자 집합의 KEGG 경로 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q215,유전자 집합의 KEGG 경로 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q216,세포사멸 관련 경로의 풍부도 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q217,세포사멸 관련 경로의 풍부도 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q218,연구에서 세포사멸 관련 경로의 풍부도 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q219,세포사멸 관련 경로의 풍부도 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q220,세포사멸 관련 경로의 풍부도 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q241,후보 화합물들의 도킹 점수 비교를 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q242,후보 화합물들의 도킹 점수 비교 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q243,연구에서 후보 화합물들의 도킹 점수 비교를 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q244,후보 화합물들의 도킹 점수 비교에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q245,후보 화합물들의 도킹 점수 비교를 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q261,시뮬레이션 궤적의 RMSD 분석을 하고 싶어. 어떤 도구가 필요해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q262,시뮬레이션 궤적의 RMSD 분석 방법을 알려줄 수 있어?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q263,연구에서 시뮬레이션 궤적의 RMSD 분석을 해야 하는데 뭘 쓰면 될까?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q264,시뮬레이션 궤적의 RMSD 분석에 적합한 분석 프로그램을 추천해줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q265,시뮬레이션 궤적의 RMSD 분석을 진행하려면 어떤 분석부터 시작해야 해?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q341,질병 관련 유전자 조사를 하고 이어서 화합물 표적 후보 탐색을 하고 싶어.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q342,질병 관련 유전자 조사하고 화합물 표적 후보 탐색까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q343,질병 관련 유전자 조사부터 화합물 표적 후보 탐색까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q344,먼저 질병 관련 유전자 조사를 한 다음 화합물 표적 후보 탐색을 하려고 해.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q345,질병 관련 유전자 조사도 해야 하고 화합물 표적 후보 탐색도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q361,단백질 네트워크 분석을 하고 이어서 허브 단백질 구조 시각화를 하고 싶어.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q362,단백질 네트워크 분석하고 허브 단백질 구조 시각화까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q363,단백질 네트워크 분석부터 허브 단백질 구조 시각화까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q364,먼저 단백질 네트워크 분석을 한 다음 허브 단백질 구조 시각화를 하려고 해.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q365,단백질 네트워크 분석도 해야 하고 허브 단백질 구조 시각화도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q366,화합물 결합 자세 예측을 하고 이어서 분자 동역학 시뮬레이션을 하고 싶어.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q367,화합물 결합 자세 예측하고 분자 동역학 시뮬레이션까지 필요해. 도구 순서 알려줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q368,화합물 결합 자세 예측부터 분자 동역학 시뮬레이션까지 연구 흐름을 만들어줘.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q369,먼저 화합물 결합 자세 예측을 한 다음 분자 동역학 시뮬레이션을 하려고 해.,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q370,화합물 결합 자세 예측도 해야 하고 분자 동역학 시뮬레이션도 해야 하는데 어떤 프로그램이 좋아?,SPECIFIC_TASK,SPECIFIC_TASK,True
+Q385,질병 치료 표적 발굴 연구를 시작하려는데 전체 과정을 알려줘.,BROAD_GOAL,BROAD_GOAL,True
+Q386,질병 치료 표적 발굴 연구에 필요한 분석 순서를 설계하고 싶어.,BROAD_GOAL,BROAD_GOAL,True
+Q387,질병 치료 표적 발굴 연구를 처음부터 계획하려면 어떻게 해야 해?,BROAD_GOAL,BROAD_GOAL,True
+Q388,질병 치료 표적 발굴 연구용 분석 워크플로를 추천해줘.,BROAD_GOAL,BROAD_GOAL,True
+Q411,약물 분석 좀 도와줘.,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q412,약물 분석을 하고 싶은데 뭘 해야 해?,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q413,약물 분석 관련 프로그램은 뭐가 좋아?,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q414,약물 분석 어떻게 하는지 알려줘.,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q415,약물 분석용 도구 추천해줘.,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q421,생물정보학 분석 좀 도와줘.,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q422,생물정보학 분석을 하고 싶은데 뭘 해야 해?,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q423,생물정보학 분석 관련 프로그램은 뭐가 좋아?,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q424,생물정보학 분석 어떻게 하는지 알려줘.,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q425,생물정보학 분석용 도구 추천해줘.,NEEDS_CLARIFICATION,NEEDS_CLARIFICATION,True
+Q441,단일세포 RNA-seq 세포 유형 군집화를 하고 싶어. 어떤 도구가 필요해?,OUT_OF_SCOPE,OUT_OF_SCOPE,True
+Q442,단일세포 RNA-seq 세포 유형 군집화 방법을 알려줄 수 있어?,OUT_OF_SCOPE,OUT_OF_SCOPE,True
+Q443,연구에서 단일세포 RNA-seq 세포 유형 군집화를 해야 하는데 뭘 쓰면 될까?,OUT_OF_SCOPE,OUT_OF_SCOPE,True
+Q444,단일세포 RNA-seq 세포 유형 군집화에 적합한 분석 프로그램을 추천해줘.,OUT_OF_SCOPE,OUT_OF_SCOPE,True
+Q445,단일세포 RNA-seq 세포 유형 군집화를 진행하려면 어떤 분석부터 시작해야 해?,OUT_OF_SCOPE,OUT_OF_SCOPE,True

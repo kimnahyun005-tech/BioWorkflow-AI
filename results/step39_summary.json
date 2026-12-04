@@ -1,0 +1,146 @@
+{
+  "status": "STEP39_FIRST_HOLDOUT_EVALUATION",
+  "created_utc": "2026-12-02T21:14:21.389703+00:00",
+  "gold_count": 60,
+  "specific_count": 42,
+  "dialogue_count": 16,
+  "frozen_at": "2026-12-02T21:14:18.591553+00:00",
+  "holdout_unresolved_active_OR_case_ids": [
+    "N025",
+    "N032",
+    "N034",
+    "N035",
+    "N036",
+    "N052"
+  ],
+  "dialogue_unresolved_active_OR_scenario_ids": [
+    "F09",
+    "F14"
+  ],
+  "model_scores": {
+    "A": {
+      "type_n": 60,
+      "type_accuracy": 0.7333333333333333,
+      "type_macro_f1": 0.3802083333333333,
+      "type_correct": 44,
+      "intent_n_gold_specific": 42,
+      "intent_micro_precision": 0.7352941176470589,
+      "intent_micro_recall": 0.5102040816326531,
+      "intent_micro_f1": 0.6024096385542169,
+      "intent_macro_f1": 0.6061968895302228,
+      "intent_exact_match": 0.35714285714285715,
+      "intent_exact_correct": 15,
+      "per_label_f1": {
+        "DEG": 0.5,
+        "COEXPRESSION": 0.5714285714285714,
+        "DISEASE_GENE": 0.75,
+        "COMPOUND_TARGET": 0.5,
+        "PPI": 0.6,
+        "ENRICHMENT": 0.8888888888888888,
+        "DOCKING": 0.5454545454545454,
+        "MD": 0.5,
+        "STRUCTURE_VIS": 0.6
+      }
+    },
+    "B": {
+      "type_n": 60,
+      "type_accuracy": 0.75,
+      "type_macro_f1": 0.40854978354978355,
+      "type_correct": 45,
+      "intent_n_gold_specific": 42,
+      "intent_micro_precision": 0.8285714285714286,
+      "intent_micro_recall": 0.5918367346938775,
+      "intent_micro_f1": 0.6904761904761905,
+      "intent_macro_f1": 0.6967711301044635,
+      "intent_exact_match": 0.5,
+      "intent_exact_correct": 21,
+      "per_label_f1": {
+        "DEG": 0.6,
+        "COEXPRESSION": 0.75,
+        "DISEASE_GENE": 0.8888888888888888,
+        "COMPOUND_TARGET": 0.6666666666666666,
+        "PPI": 0.6666666666666666,
+        "ENRICHMENT": 0.75,
+        "DOCKING": 0.6153846153846154,
+        "MD": 0.6666666666666666,
+        "STRUCTURE_VIS": 0.6666666666666666
+      }
+    },
+    "C": {
+      "type_n": 60,
+      "type_accuracy": 0.7333333333333333,
+      "type_macro_f1": 0.33499999999999996,
+      "type_correct": 44,
+      "intent_n_gold_specific": 42,
+      "intent_micro_precision": 0.8235294117647058,
+      "intent_micro_recall": 0.5714285714285714,
+      "intent_micro_f1": 0.6746987951807228,
+      "intent_macro_f1": 0.678252611585945,
+      "intent_exact_match": 0.47619047619047616,
+      "intent_exact_correct": 20,
+      "per_label_f1": {
+        "DEG": 0.6,
+        "COEXPRESSION": 0.75,
+        "DISEASE_GENE": 0.8888888888888888,
+        "COMPOUND_TARGET": 0.5,
+        "PPI": 0.6666666666666666,
+        "ENRICHMENT": 0.75,
+        "DOCKING": 0.6153846153846154,
+        "MD": 0.6666666666666666,
+        "STRUCTURE_VIS": 0.6666666666666666
+      }
+    },
+    "C_full_pipeline": {
+      "type_n": 60,
+      "type_accuracy": 0.8166666666666667,
+      "type_macro_f1": 0.6261820330969268,
+      "type_correct": 49,
+      "intent_n_gold_specific": 42,
+      "intent_micro_precision": 0.8409090909090909,
+      "intent_micro_recall": 0.7551020408163265,
+      "intent_micro_f1": 0.7956989247311828,
+      "intent_macro_f1": 0.7941237774571107,
+      "intent_exact_match": 0.5952380952380952,
+      "intent_exact_correct": 25,
+      "per_label_f1": {
+        "DEG": 0.6666666666666666,
+        "COEXPRESSION": 0.75,
+        "DISEASE_GENE": 0.8,
+        "COMPOUND_TARGET": 1.0,
+        "PPI": 0.8,
+        "ENRICHMENT": 0.8888888888888888,
+        "DOCKING": 0.7142857142857143,
+        "MD": 0.7272727272727273,
+        "STRUCTURE_VIS": 0.8
+      }
+    }
+  },
+  "workflow_initial": {
+    "required_groups": 55,
+    "required_groups_visible": 42,
+    "required_groups_active": 41,
+    "required_edges": 6,
+    "required_edges_met": 5,
+    "required_tool_edges": 5,
+    "required_tool_edges_met": 5,
+    "required_tool_edges_visible_met": 5,
+    "forbidden_edge_violation_cases": 0,
+    "parallel_violation_cases": 0,
+    "forbidden_visible_cases": 1,
+    "interpretation": "도구 순서 충족은 활성화된 카드 기준. 별도 visible 지표는 조건부 대안 포함. 실제 실행 검증 아님."
+  },
+  "dialogue_pass": 10,
+  "dialogue_review_needed": 6,
+  "question_turns": 21,
+  "dialogue_natural_text_parsed": 19,
+  "dialogue_scenarios_with_natural_text_turn": 10,
+  "dialogue_scenarios_without_turn": 6,
+  "dialogue_natural_text_unclear": 0,
+  "dialogue_natural_text_missing_plan": 2,
+  "limitations": [
+    "AI 작성 및 인간 승인 후보 문장: 실제 사용자 데이터 대표성을 보장하지 않음",
+    "후속 대화는 사전 작성된 자연어 응답 시뮬레이션이지 브라우저 사용성 실험이 아님",
+    "도구 표시/활성 상태는 도구 실행 성공률이나 생물학적 적합성의 증거가 아님",
+    "첫 평가 후 같은 문장으로 규칙을 수정해 재평가한 수치는 독립 성능이 아님"
+  ]
+}
